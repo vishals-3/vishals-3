@@ -1,0 +1,24 @@
+# Hi, I'm Vishal Srinivasan
+
+Software engineer in the Bay Area, interested in backend, systems, and
+AI infrastructure. This GitHub is where I build the systems behind
+those roles from scratch — distributed caching, inference scheduling —
+and contribute to open source.
+
+## Projects
+
+- **[shardcache](https://github.com/vishals3/shardcache)** — distributed
+  cache in C++17: consistent hashing, quorum replication, WAL
+  durability, read repair, failure-mode tests and benchmarks.
+- **[inferloop](https://github.com/vishals3/inferloop)** — LLM inference
+  scheduler simulator: continuous batching, paged KV cache, prefix
+  sharing, preemption; measured 1.7x throughput vs static batching.
+
+## Skills
+
+C++ · Python · TypeScript · React · Node.js · Go · Java · SQL ·
+Kubernetes · Docker · PostgreSQL · Redis · Kafka
+
+## Elsewhere
+
+- LinkedIn: https://www.linkedin.com/in/vishal-s-650117246
