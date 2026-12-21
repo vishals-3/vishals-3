@@ -63,6 +63,10 @@ scheduling – and contribute to open source.
   document-sync core in dependency-free Python: MV/LWW registers,
   PN-counter, add-wins OR-set, RGA collaborative text, hybrid logical
   clocks, causal delivery, delta anti-entropy, tombstone GC.
+- **[windowforge](https://github.com/vishals-3/windowforge)** – event-time
+    stream-processing core in dependency-free Python: watermarks,
+    tumbling/sliding/session windows, triggers, late data, checkpointing,
+    interval join.
 
 ## Skills
 
