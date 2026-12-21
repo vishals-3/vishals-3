@@ -47,6 +47,10 @@ scheduling – and contribute to open source.
   replicated append-only log broker core in dependency-free Python:
   ISR/high-watermark replication, leader failover, idempotent producers,
   consumer groups, compaction and retention.
+- **[searchforge](https://github.com/vishals-3/searchforge)** – inverted-index
+  search core in header-only C++17: segments, tombstones and merge,
+  BM25 ranking, positional phrase queries, delta+varint posting
+  compression.
 
 ## Skills
 
