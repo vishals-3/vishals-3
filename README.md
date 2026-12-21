@@ -51,6 +51,10 @@ scheduling – and contribute to open source.
   search core in header-only C++17: segments, tombstones and merge,
   BM25 ranking, positional phrase queries, delta+varint posting
   compression.
+- **[flowforge](https://github.com/vishals-3/flowforge)** – durable
+  workflow execution engine in dependency-free Python: event-sourced
+  history, deterministic replay, activities with retries, durable timers,
+  signals, cancellation, and versioning.
 
 ## Skills
 
