@@ -21,6 +21,8 @@ and contribute to open source.
 - **[lsmforge](https://github.com/vishals-3/lsmforge)** – LSM-tree storage
   engine in C++17: WAL, MVCC memtable, SSTables, bloom filters,
   compaction.
+- **[raftforge](https://github.com/vishals-3/raftforge)** – Raft consensus
+  with a linearizable key-value store in Python.
 
 ## Skills
 
