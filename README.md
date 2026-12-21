@@ -22,6 +22,9 @@ scheduling – and contribute to open source.
   data-plane core in header-only C++17: routing trie, GCRA and
   hierarchical rate limiting, circuit breaker, retry budget, and
   power-of-two-choices load balancing.
+- **[traceforge](https://github.com/vishals-3/traceforge)** – Gorilla-compressed
+  time-series database core in header-only C++17: label index, chunk
+  sealing, downsampling, retention, and Prometheus-style queries.
 - **[kernlab](https://github.com/vishals-3/kernlab)** – OS internals in C++17 with
   multi-core scheduling, virtual memory/COW fork, and buddy allocation.
 - **[streamforge](https://github.com/vishals-3/streamforge)** – exactly-once-ish
