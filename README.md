@@ -43,6 +43,10 @@ scheduling – and contribute to open source.
   cluster-scheduler simulator in dependency-free Python: DRF fairness,
   gang scheduling, backfill, priority preemption, quotas, anti-affinity,
   node-failure rescheduling.
+- **[logforge](https://github.com/vishals-3/logforge)** – partitioned,
+  replicated append-only log broker core in dependency-free Python:
+  ISR/high-watermark replication, leader failover, idempotent producers,
+  consumer groups, compaction and retention.
 
 ## Skills
 
