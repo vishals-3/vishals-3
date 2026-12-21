@@ -15,6 +15,12 @@ and contribute to open source.
   sharing, preemption; measured 1.7x throughput vs static batching.
 - **[kernlab](https://github.com/vishals-3/kernlab)** – OS internals in C++17 with
   multi-core scheduling, virtual memory/COW fork, and buddy allocation.
+- **[streamforge](https://github.com/vishals-3/streamforge)** – exactly-once-ish
+  event pipeline in Java 21 / Spring Boot: Kafka and PostgreSQL
+  transactional outbox, idempotent consumers, DLQ/replay.
+- **[lsmforge](https://github.com/vishals-3/lsmforge)** – LSM-tree storage
+  engine in C++17: WAL, MVCC memtable, SSTables, bloom filters,
+  compaction.
 
 ## Skills
 
