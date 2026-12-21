@@ -55,6 +55,10 @@ scheduling – and contribute to open source.
   workflow execution engine in dependency-free Python: event-sourced
   history, deterministic replay, activities with retries, durable timers,
   signals, cancellation, and versioning.
+- **[blobforge](https://github.com/vishals-3/blobforge)** – content-addressed
+  object storage core in dependency-free Python: gear-hash CDC,
+  SHA-256 deduplication, Reed-Solomon erasure coding over GF(256),
+  scrub/repair, versioning, range reads, multipart, mark-sweep GC.
 
 ## Skills
 
