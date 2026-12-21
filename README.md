@@ -3,7 +3,8 @@
 Software engineer in the Bay Area, interested in backend, systems, and
 AI infrastructure. This GitHub is where I build the systems behind
 those roles from scratch – distributed caching, inference scheduling,
-vector search, API gateways – and contribute to open source.
+vector search, API gateways, columnar query execution, cluster
+scheduling – and contribute to open source.
 
 ## Projects
 
@@ -31,6 +32,14 @@ vector search, API gateways – and contribute to open source.
   compaction.
 - **[raftforge](https://github.com/vishals-3/raftforge)** – Raft consensus
   with a linearizable key-value store in Python.
+- **[queryforge](https://github.com/vishals-3/queryforge)** – vectorized
+  columnar SQL query engine in header-only C++17: dictionary-encoded
+  strings, selection vectors, hash join/aggregation, predicate
+  pushdown, EXPLAIN.
+- **[schedforge](https://github.com/vishals-3/schedforge)** – deterministic
+  cluster-scheduler simulator in dependency-free Python: DRF fairness,
+  gang scheduling, backfill, priority preemption, quotas, anti-affinity,
+  node-failure rescheduling.
 
 ## Skills
 
