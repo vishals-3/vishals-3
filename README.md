@@ -15,7 +15,7 @@ vector search, API gateways – and contribute to open source.
   sharing, preemption; measured 1.7x throughput vs static batching.
 - **[vecforge](https://github.com/vishals-3/vecforge)** – HNSW approximate
   nearest-neighbor search in header-only C++17: multi-layer graph,
-  efSearch recall/latency tuning, cosine/L2/inner-product distances,
+  efSearch recall/latency tuning, cosine and L2 distances,
   filtered search and tombstone deletes, benchmarked against brute force.
 - **[gateforge](https://github.com/vishals-3/gateforge)** – API gateway
   data-plane core in header-only C++17: routing trie, GCRA and
