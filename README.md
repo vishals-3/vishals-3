@@ -67,6 +67,10 @@ scheduling – and contribute to open source.
     stream-processing core in dependency-free Python: watermarks,
     tumbling/sliding/session windows, triggers, late data, checkpointing,
     interval join.
+- **[authforge](https://github.com/vishals-3/authforge)** – OAuth 2.1 /
+  OIDC-style authorization-server core in dependency-free Python: PKCE,
+  refresh rotation with reuse detection, JWT key rotation, TOTP MFA,
+  RBAC policy.
 
 ## Skills
 
