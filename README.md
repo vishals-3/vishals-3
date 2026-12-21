@@ -59,6 +59,10 @@ scheduling – and contribute to open source.
   object storage core in dependency-free Python: gear-hash CDC,
   SHA-256 deduplication, Reed-Solomon erasure coding over GF(256),
   scrub/repair, versioning, range reads, multipart, mark-sweep GC.
+- **[syncforge](https://github.com/vishals-3/syncforge)** – CRDT
+  document-sync core in dependency-free Python: MV/LWW registers,
+  PN-counter, add-wins OR-set, RGA collaborative text, hybrid logical
+  clocks, causal delivery, delta anti-entropy, tombstone GC.
 
 ## Skills
 
