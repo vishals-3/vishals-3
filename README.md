@@ -71,6 +71,11 @@ scheduling – and contribute to open source.
   OIDC-style authorization-server core in dependency-free Python: PKCE,
   refresh rotation with reuse detection, JWT key rotation, TOTP MFA,
   RBAC policy.
+- **[buildforge](https://github.com/vishals-3/buildforge)** – incremental
+  build engine core in dependency-free Python: content-addressed action
+  keys, early cutoff, shareable action cache, dynamic depfile
+  dependencies, failure isolation, rebuild explanations, deterministic
+  parallel scheduling with critical-path analysis.
 
 ## Skills
 
